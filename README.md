@@ -1,94 +1,35 @@
-# ☕ Object Oriented Programming in Java
+# Object-Oriented Programming lab (Java)
 
-## 📌 Repository Overview
+**Ten exercises, from first loops to packages, exceptions and files.**
 
-This repository contains my complete practice and implementation of **Object-Oriented Programming (OOPS) concepts in Java**.
+| Exercise | Topic | Examples |
+|---|---|---|
+| 1, 2 | UML design (StarUML files) | ATM system, hospital system |
+| 3 | Java basics | Prime check, Fibonacci, digit sums, largest number |
+| 4 | Inheritance | Cars, shapes, people, bank account |
+| 5 | Constructors (`C*`) and polymorphism (`P*`) | Overloading and overriding |
+| 6 | Abstract classes (`A1`–`A4`) and interfaces (`A5`–`A8`) | Calculator, shapes, devices |
+| 7 | Encapsulation | Bank account, student, employee, patient |
+| 8 | Packages, built-in and self-made | `shapes`, `calculator`, date and time |
+| 9 | Exceptions | Division by zero, a custom `InvalidAgeException` |
+| 10 | Files | Writing, buffered writing, reading |
 
-All core OOPS concepts are implemented separately from **Exercise 1 to Exercise 10**, covering theoretical understanding and practical coding.
+`Raptor/` has three flowchart projects, and `Lab Document/` has the lab record and report.
 
----
+## Run one
 
-## 🎓 Info
+```bash
+cd "Exercise 9"
+javac CE1.java
+java CE1
+```
 
-- 📚 Course: Object Oriented Programming  
+The package examples need their packages compiled with them:
 
----
+```bash
+cd "Exercise 8"
+javac -d out Circle.java Rectangle.java Pack2.java
+java -cp out Pack2
+```
 
-## 🚀 Topics Covered
-
-### 🔹 Core Java
-- Basic Java Syntax
-- Variables & Data Types
-- Operators
-- Control Statements
-- Loops
-- Methods
-
-### 🔹 OOPS Concepts
-- Classes & Objects
-- Constructors
-- Inheritance
-- Polymorphism
-- Abstraction
-- Encapsulation
-- Method Overloading & Overriding
-- Interfaces
-- Packages
-
-### 🔹 Advanced Java Concepts
-- File Handling
-- Exception Handling
-- User-defined Exceptions
-- Collections 
-
-### 🔹 UML Diagrams
-- Class Diagrams
-- Use Case Diagrams
-- Sequence Diagrams
-- Collaboration Diagrams
-
-### 🔹 RAPTOR Flowcharts
-- Algorithm Visualization
-- Flowchart-based Logic Design
-- Documented RAPTOR Programs (PDF Included)
-
-
----
-
-## 📘 Learnings & Skills Gained
-
-- Strong understanding of OOPS principles
-- Practical implementation of Java programs
-- Exception & File handling in Java
-- UML design modeling
-- Algorithm visualization using RAPTOR
-- Improved problem-solving and logical thinking
-
----
-
-## 🛠 Technologies Used
-
-- Java
-- UML Modeling
-- RAPTOR
-- VS Code
-
----
-
-## 📈 Outcome
-
-This repository demonstrates my understanding of:
-- Object-Oriented Design
-- Java Programming
-- Structured Problem Solving
-
----
-
-## 🔗 Future Enhancements
-
-- Mini OOPS-based Projects
-- Design Patterns
-
----
-
-### ⭐ If you find this useful, feel free to star the repository!
+Coursework by [Ganath Avinash](https://github.com/Ganath-Avinash), B.Tech Computer Science, Amrita Vishwa Vidyapeetham, Chennai.

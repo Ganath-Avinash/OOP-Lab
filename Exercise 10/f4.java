@@ -1,3 +1,4 @@
+import java.io.BufferedReader;
 import java.io.FileReader;
 import java.io.FileNotFoundException;
 public class f4{
@@ -8,7 +9,7 @@ BufferedReader b1=new BufferedReader(f1);
 String c=b1.readLine();
 while (c!=null){
 System.out.print(c);
-c=b1.read();
+c=b1.readLine();
 }
 b1.close();
 }
